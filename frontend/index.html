@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>In Passing: Packets Are Cool, Kinda Easy Though</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>In Passing: Packets Are Cool, Kinda Easy Though</h1>
+
+    <p class="desc">
+      A simple ######. Or is it?
+    </p>
+
+    <a href="frontend/mysteriousAsMe.txt" download>
+      <button class="primary">Download ######.txt</button>
+    </a>
+
+    <div class="hints">
+      <button onclick="revealHint(1)">Reveal Hint 1</button>
+      <p id="hint1" class="hint hidden">
+        Make sure you look a-HEAD-er… not everything worth reading comes later.
+      </p>
+
+      <button onclick="revealHint(2)">Reveal Hint 2</button>
+      <p id="hint2" class="hint hidden">
+        Some numbers are fine as they are. One prefers to be called by name.
+      </p>
+    </div>
+
+    <div class="submit">
+      <input type="text" id="flag" placeholder="purushCtf{...}">
+      <button class="primary" onclick="submitFlag()">Submit</button>
+      <p id="result"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
